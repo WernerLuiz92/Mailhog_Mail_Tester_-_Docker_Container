@@ -21,29 +21,7 @@ This repository contains a Docker Compose file for setting up a service to test 
     ```bash
         docker-compose up -d
     ```
-6. 🔧 Configure the `.env` file in your Laravel project. Run in the terminal.
-    ```bash
-        bin/bash mailhog-config.sh
-    ```
-    This will print the following:
-    ```bash
-        Mailhog is running on 172.X.X.X:YYYY
-        Remember to add this to your Laravel Project's .env
-
-        # Mailhog configuration
-        MAIL_MAILER=smtp
-        MAIL_HOST=172.X.X.X
-        MAIL_PORT=YYYY
-        MAIL_USERNAME=
-        MAIL_PASSWORD=
-        MAIL_ENCRYPTION=
-        MAIL_FROM_ADDRESS='your@email.com'
-        MAIL_FROM_NAME="${APP_NAME}"
-    ```
-
-    Copy the printed values and paste it in your project's `.env` file.
-
-7. 🥳 Test your emails. And be happy. 🥳
+6. 🥳 Test your emails. And be happy. 🥳
 
 
 ## Contributing
