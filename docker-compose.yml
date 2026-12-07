@@ -1,16 +1,14 @@
-version: "3.7"
 services:
   # SMTP Server
   smtp:
-    build:
-      context: ./bin/mailhog
-      dockerfile: Dockerfile
+    image: mailhog/mailhog:v1.0.1
     container_name: smtp_mailhog
-    restart: 'always'
-    logging:
-      driver: 'none'
+    restart: always
     ports:
       - "${SMTP_PORT:-1025}:1025"
       - "${MAILHOG_UI_PORT:-8025}:8025"
+    environment:
+      MH_STORAGE: maildir
+      MH_MAILDIR_PATH: /maildir
     volumes:
-      - ./storage/mail:/var/mailhog
+      - ./storage/mail:/maildir

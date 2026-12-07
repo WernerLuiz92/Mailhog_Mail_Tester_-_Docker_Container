@@ -1,0 +1,4 @@
+# E-mails armazenados pelo MailHog
+/storage/mail/*
+!/storage/.gitkeep
+!/storage/mail/.gitkeep
